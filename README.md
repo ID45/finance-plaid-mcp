@@ -214,10 +214,9 @@ MIT License
 
 - Built with [Anthropic's MCP](https://modelcontextprotocol.io)
 - Powered by [Plaid](https://plaid.com)
-- Created as a portfolio project demonstrating AI engineering skills
+
 
 ---
 
 **⭐ If you found this helpful, please star the repo!**
 
-Save the file (Ctrl+S)
